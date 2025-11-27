@@ -412,11 +412,3 @@ def recognize_and_solve_sudoku(image, model, old_sudoku):
     result = np.where(result_sudoku.sum(axis=-1,keepdims=True)!=0, result_sudoku, image)
 
     return result
-
-
-
-  
-
-
-
-
